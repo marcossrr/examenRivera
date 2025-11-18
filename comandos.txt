@@ -9,3 +9,6 @@
 9. touch ../login
 10. rm ../bbdd/consultas.sql
 11. mv ../prog/index.php ./index2.php
+12. echo "select * from clients" >> ../login
+cd ..
+rm -rm examenRivera
