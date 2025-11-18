@@ -3,3 +3,5 @@
 3. cd examenRivera
 4. touch prog/index.php
 5. cp ../prog/index.php ../bbdd/consultas.sql
+cd examenRivera
+mkdir git
