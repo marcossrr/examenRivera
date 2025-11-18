@@ -1,0 +1,2 @@
+mkdir examenRivera
+touch prog si bbdd
