@@ -1,2 +1,5 @@
-mkdir examenRivera
-touch prog si bbdd
+1. mkdir examenRivera
+2. mkdir prog si bbdd
+3. cd examenRivera
+4. touch prog/index.php
+
