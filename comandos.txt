@@ -2,4 +2,4 @@
 2. mkdir prog si bbdd
 3. cd examenRivera
 4. touch prog/index.php
-
+5. cp ../prog/index.php ../bbdd/consultas.sql
